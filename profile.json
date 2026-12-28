@@ -1,0 +1,81 @@
+{
+  "user": "NureniJamiu",
+  "name": "Jamiu Nureni",
+  "aka": "a.k.a. \"Penocrat\"",
+  "handle": "@NureniJamiu",
+  "role": "Software Engineer",
+  "location": "Lagos, Nigeria",
+  "created_year": 2020,
+  "tagline": "Building the web, pixel by pixel.",
+  "summary": "Software Engineer at MCPS building production-grade applications. Building Root for non-linear research, and built ReStack for DSA retention.",
+  "current": "SOFTWARE ENGINEER · MCPS",
+  "website": {
+    "label": "jamiu.tech",
+    "url": "https://jamiu.tech"
+  },
+  "socials": [
+    {
+      "label": "jamiu.tech",
+      "url": "https://jamiu.tech"
+    },
+    {
+      "label": "systemdesign.jamiu.tech",
+      "url": "https://systemdesign.jamiu.tech"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/nurenijamiu"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:nurenijamiu951@gmail.com"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Go",
+    "Rust",
+    "C++",
+    "PostgreSQL",
+    "Tailwind CSS",
+    "Docker"
+  ],
+  "featured": [
+    {
+      "repo": "root",
+      "title": "Root",
+      "period": "2026 – Present",
+      "summary": "Visual research canvas pairing React Flow node mapping with TipTap 3, multi-provider AI, and Cloudflare Workers.",
+      "url": "https://root.penocrat.workers.dev"
+    },
+    {
+      "repo": "dsa-revisit-system",
+      "title": "ReStack",
+      "period": "05.2025 – Now",
+      "summary": "DSA spaced-repetition app with a weighted-random scheduler, Go + PostgreSQL API, and daily email reminders.",
+      "url": "https://re-stack.vercel.app"
+    },
+    {
+      "repo": "waqt",
+      "title": "Waqt",
+      "period": "2026 – Present",
+      "summary": "Offline-first Rust + Tauri v2 desktop app enforcing prayer-time focus pauses with native OS hooks.",
+      "url": "https://github.com/NureniJamiu/waqt"
+    },
+    {
+      "repo": "geet",
+      "title": "Geet",
+      "period": "Personal",
+      "summary": "From-scratch Git implementation in C++ with SHA-1 object model, init, hash-object, cat-file, and CLI11.",
+      "url": "https://github.com/NureniJamiu/geet"
+    }
+  ],
+  "more_projects": [
+    { "name": "SNN Post-Stroke Plasticity", "url": "https://github.com/NureniJamiu/snn-post-stroke-plasticity" },
+    { "name": "AmaLearn", "url": "https://github.com/NureniJamiu/amatech-learning-hub" },
+    { "name": "EkoPulse", "url": "https://github.com/NureniJamiu/ekopulse" },
+    { "name": "Torollo", "url": "https://github.com/NureniJamiu/Torollo" }
+  ]
+}

@@ -1,66 +1,68 @@
-# Hi there, I'm Jamiu 👋
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Jamiu Nureni — Software Engineer, Building the web, pixel by pixel."></picture>
 
-I’m a **web artisan** building thoughtful full-stack applications.
-Right now I’m learning **Go (Golang)** and exploring **AI/ML for more accessible learning experiences**.
+<p align="center"><sub><a href="https://jamiu.tech">jamiu.tech</a> · <a href="https://systemdesign.jamiu.tech">systemdesign.jamiu.tech</a> · <a href="https://linkedin.com/in/nurenijamiu">LinkedIn</a> · <a href="mailto:nurenijamiu951@gmail.com">Email</a></sub></p>
 
-## Connect
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="On GitHub: 1,911 contributions in the last year"></picture>
 
-- GitHub: [@NureniJamiu](https://github.com/NureniJamiu)
-- Featured repositories: [root](https://github.com/NureniJamiu/root) · [dsa-system-revist](https://github.com/NureniJamiu/dsa-system-revist)
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-6m-dark.svg"><img src="assets/graph-6m-light.svg" width="100%" alt="1,261 contributions in the last 6 months"></picture>
 
-## Skills
+<details><summary>Last 12 months: 1,911 contributions</summary>
 
-### Frontend
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-12m-dark.svg"><img src="assets/graph-12m-light.svg" width="100%" alt="1,911 contributions in the last 12 months"></picture>
 
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/TypeScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-  <a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" width="36" height="36" alt="Next.js" /></a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="Tailwind CSS" /></a>
-  <a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-  <a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-  <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a>
+</details>
+
+<details><summary>2026: 1,879 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2026-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2026-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2026-dark.svg"><img src="assets/graph-2026-light.svg" width="100%" alt="1,879 contributions in 2026"></picture>
+
+</details>
+
+<details><summary>2025: 801 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2025-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2025-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2025-dark.svg"><img src="assets/graph-2025-light.svg" width="100%" alt="801 contributions in 2025"></picture>
+
+</details>
+
+<details><summary>2024: 384 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2024-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2024-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2024-dark.svg"><img src="assets/graph-2024-light.svg" width="100%" alt="384 contributions in 2024"></picture>
+
+</details>
+
+<details><summary>2023: 584 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2023-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2023-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2023-dark.svg"><img src="assets/graph-2023-light.svg" width="100%" alt="584 contributions in 2023"></picture>
+
+</details>
+
+<details><summary>2022: 431 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2022-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2022-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2022-dark.svg"><img src="assets/graph-2022-light.svg" width="100%" alt="431 contributions in 2022"></picture>
+
+</details>
+
+<details><summary>2021: 0 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2021-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2021-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2021-dark.svg"><img src="assets/graph-2021-light.svg" width="100%" alt="0 contributions in 2021"></picture>
+
+</details>
+
+<details><summary>2020: 1 contribution</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2020-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2020-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2020-dark.svg"><img src="assets/graph-2020-light.svg" width="100%" alt="1 contribution in 2020"></picture>
+
+</details>
+
+### Selected work
+
+<p align="center">
+<a href="https://root.penocrat.workers.dev"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/project-root-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/project-root-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/project-root-dark.svg"><img src="assets/project-root-light.svg" width="49%" alt="Root: Visual research canvas pairing React Flow node mapping with TipTap 3, multi-provider AI, and Cloudflare Workers."></picture></a>
+<a href="https://re-stack.vercel.app"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/project-dsa-revisit-system-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/project-dsa-revisit-system-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/project-dsa-revisit-system-dark.svg"><img src="assets/project-dsa-revisit-system-light.svg" width="49%" alt="ReStack: DSA spaced-repetition app with a weighted-random scheduler, Go + PostgreSQL API, and daily email reminders."></picture></a>
+<a href="https://github.com/NureniJamiu/waqt"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/project-waqt-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/project-waqt-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/project-waqt-dark.svg"><img src="assets/project-waqt-light.svg" width="49%" alt="Waqt: Offline-first Rust + Tauri v2 desktop app enforcing prayer-time focus pauses with native OS hooks."></picture></a>
+<a href="https://github.com/NureniJamiu/geet"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/project-geet-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/project-geet-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/project-geet-dark.svg"><img src="assets/project-geet-light.svg" width="49%" alt="Geet: From-scratch Git implementation in C++ with SHA-1 object model, init, hash-object, cat-file, and CLI11."></picture></a>
 </p>
 
-### Backend and Data
+<p align="center"><sub>More: <a href="https://github.com/NureniJamiu/snn-post-stroke-plasticity">SNN Post-Stroke Plasticity</a> · <a href="https://github.com/NureniJamiu/amatech-learning-hub">AmaLearn</a> · <a href="https://github.com/NureniJamiu/ekopulse">EkoPulse</a> · <a href="https://github.com/NureniJamiu/Torollo">Torollo</a></sub></p>
 
-<p align="left">
-  <a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="Node.js" /></a>
-  <a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" width="36" height="36" alt="Express" /></a>
-  <a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" width="36" height="36" alt="GraphQL" /></a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a>
-  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a>
-  <a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a>
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg" width="36" height="36" alt="Laravel" /></a>
-</p>
-
-### Tooling and Workflow
-
-<p align="left">
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
-  <a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" width="36" height="36" alt="Vite" /></a>
-  <a href="https://webpack.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/webpack-colored.svg" width="36" height="36" alt="Webpack" /></a>
-  <a href="https://babeljs.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/babel-colored-dark.svg" width="36" height="36" alt="Babel" /></a>
-  <a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
-</p>
-
-## Featured projects
-
-- [**root**](https://github.com/NureniJamiu/root) — A canvas-based, node-driven tool for conducting and presenting non-linear research.
-- [**dsa-system-revist**](https://github.com/NureniJamiu/dsa-system-revist) — Project repository.
-
-## GitHub stats
-
-<p align="left">
-  <a href="https://github.com/NureniJamiu">
-    <img
-      src="https://github-readme-streak-stats.herokuapp.com/?user=NureniJamiu&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true"
-      alt="GitHub contribution streak for NureniJamiu"
-    />
-  </a>
-</p>
+<p align="center"><sub>Redrawn nightly by GitHub Actions · <a href="https://jamiu.tech">jamiu.tech</a></sub></p>
