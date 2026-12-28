@@ -221,14 +221,8 @@ def graph_svg(t, dim, days, start, end, words, note="contributions per day", sec
 def graph_specs(data, today):
     c = data["contrib"]
     first = date.fromisoformat(c["grid_first"])
-    specs = [("6m", None), ("12m", "Last 12 months")]
-    for y in range(today.year, c["since_year"] - 1, -1):
-        specs.append((str(y), str(y)))
-    out = []
-    for key, summary in specs:
-        start, end, words = range_of(key, today, first)
-        out.append((key, summary, start, end, words))
-    return out
+    start, end, words = range_of("12m", today, first)
+    return [("12m", None, start, end, words)]
 
 
 def make_graphs(t, data, today):
@@ -236,16 +230,14 @@ def make_graphs(t, data, today):
     info = {}
     days = data["contrib"]["days"]
     for key, _, start, end, words in graph_specs(data, today):
-        wide = key == "6m"
-        sec = "03 — ACTIVITY" if wide else f"03 — {key.upper()}"
         for suffix, dim in (
-            ("", DESKTOP_6M if wide else DESKTOP_YEAR),
-            ("-phone", PHONE_6M if wide else PHONE_YEAR),
+            ("", DESKTOP_YEAR),
+            ("-phone", PHONE_YEAR),
         ):
             s, total, title = graph_svg(
                 t, dim, days, start, end, words,
                 note="per day" if suffix else "contributions per day",
-                sec_label=sec,
+                sec_label="03 — ACTIVITY",
             )
             svgs[f"graph-{key}{suffix}-{t}.svg"] = s
             info[key] = (total, title)

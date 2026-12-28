@@ -43,24 +43,9 @@ def render_readme(profile, data, today, graph_info):
             f"On GitHub: {fmt(data['contrib']['last_year_total'])} contributions in the last year",
         ),
         "",
-        picture("graph-6m", graph_info["6m"][1]),
+        picture("graph-12m", graph_info["12m"][1]),
         "",
     ]
-
-    for key, summary, _, _, _ in graph_specs(data, today):
-        if summary is None:
-            continue
-        total, title = graph_info[key]
-        unit = "contribution" if total == 1 else "contributions"
-        label = f"{summary}: {fmt(total)} {unit}"
-        lines += [
-            f"<details><summary>{label}</summary>",
-            "",
-            picture(f"graph-{key}", title),
-            "",
-            "</details>",
-            "",
-        ]
 
     # Featured 2x2 grid
     lines += [
@@ -138,7 +123,7 @@ def main():
 
     print(
         f"Done! Last year: {fmt(data['contrib']['last_year_total'])} contributions | "
-        f"6m: {fmt(graph_info['6m'][0])} | "
+        f"12m: {fmt(graph_info['12m'][0])} | "
         f"Best month: {data['contrib']['best_month']['ym']} ({fmt(data['contrib']['best_month']['total'])}) | "
         f"Best day: {data['contrib']['best_day']['date']} ({fmt(data['contrib']['best_day']['total'])})"
     )
