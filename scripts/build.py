@@ -69,10 +69,6 @@ def render_readme(profile, data, today, graph_info):
             "",
         ]
 
-    lines += [
-        f'<p align="center"><sub>Redrawn nightly by GitHub Actions · <a href="{profile["website"]["url"]}">{profile["website"]["label"]}</a></sub></p>',
-        "",
-    ]
     return "\n".join(lines)
 
 

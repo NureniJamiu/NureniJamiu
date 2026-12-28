@@ -17,5 +17,3 @@
 </p>
 
 <p align="center"><sub>More: <a href="https://github.com/NureniJamiu/amatech-learning-hub">AmaLearn</a> · <a href="https://github.com/NureniJamiu/ekopulse">EkoPulse</a> · <a href="https://github.com/NureniJamiu/Torollo">Torollo</a></sub></p>
-
-<p align="center"><sub>Redrawn nightly by GitHub Actions · <a href="https://jamiu.tech">jamiu.tech</a></sub></p>

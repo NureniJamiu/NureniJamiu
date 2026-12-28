@@ -47,23 +47,14 @@ def hero_card(t, profile, meta, phone=False):
         cx += pw + pill_gap
     stack_h = rows * pill_h + (rows - 1) * pill_gap
 
-    header_h = 40
-    body_h = 24 + (32 if phone else 38) + 22 + 22 + len(sum_lines) * (20 if phone else 22) + 22 + stack_h + 26
-    H = 2 * outer + header_h + body_h
+    body_h = 28 + (32 if phone else 38) + 22 + 22 + len(sum_lines) * (20 if phone else 22) + 22 + stack_h + 26
+    H = 2 * outer + body_h
 
     s = Svg(W, H, t, f"{profile['name']} — {profile['role']}")
-    fx, fy, fw, fh = s.frame(pad_outer=outer, fill="card", stroke="border", dots=True, accent_top=True)
+    fx, fy, fw, fh = s.frame(pad_outer=outer, fill="card", stroke="border", dots=True, accent_top=False)
 
-    # Top Swiss bar (pixel JN monogram + / PROFILE on left, location + repos on right)
-    mw = s.jn_mark(fx + pad, fy + 12, px=3.0)
-    s.text(fx + pad + mw + 10, fy + 24, "/ PROFILE", "g400", 11, "subtle", tracking="0.08em")
-    if not phone:
-        meta_txt = f"01 — ABOUT  ·  {meta.get('public_repos', 0)} REPOS"
-        s.text(fx + fw - pad, fy + 24, meta_txt, "g400", 10.5, "subtle", "end", tracking="0.06em")
-    s.line(fx, fy + header_h, fx + fw, fy + header_h, stroke="border")
-
-    # Body
-    y = fy + header_h + (28 if phone else 36)
+    # Body (no top navbar)
+    y = fy + (36 if phone else 44)
     s.text(fx + pad, y, profile["name"], "g700", 24 if phone else 32, "text", tracking="-0.03em")
     if not phone:
         nw = text_width(profile["name"], "g700", 32) * 0.96
@@ -110,7 +101,6 @@ def github_card(t, data, today, phone=False):
     pad = 20 if phone else 28
     gap = 10 if phone else 14
     header_h = 38
-    updated = _date_label(today.isoformat())
 
     if phone:
         ch = 88
@@ -118,7 +108,8 @@ def github_card(t, data, today, phone=False):
         s = Svg(W, H, t, f"On GitHub: {fmt(last_total)} contributions in the last year")
         fx, fy, fw, fh = s.frame(pad_outer=outer, fill="card", stroke="border", dots=True)
         s.text(fx + pad, fy + 23, "02 — ON GITHUB", "g500", 11, "text", tracking="0.06em")
-        s.text(fx + fw - pad, fy + 23, updated, "g400", 10, "subtle", "end")
+        if streak > 0:
+            s.text(fx + fw - pad, fy + 23, f"{streak}D STREAK", "g400", 10, "subtle", "end")
         s.line(fx, fy + header_h, fx + fw, fy + header_h, stroke="border")
 
         items = [
@@ -145,8 +136,8 @@ def github_card(t, data, today, phone=False):
     fx, fy, fw, fh = s.frame(pad_outer=outer, fill="card", stroke="border", dots=True)
 
     s.text(fx + pad, fy + 23, "02 — ON GITHUB", "g500", 11, "text", tracking="0.06em")
-    right_note = f"{streak}D STREAK  ·  REDRAWN NIGHTLY  ·  {updated}" if streak > 0 else f"REDRAWN NIGHTLY  ·  {updated}"
-    s.text(fx + fw - pad, fy + 23, right_note, "g400", 10.5, "subtle", "end", tracking="0.04em")
+    if streak > 0:
+        s.text(fx + fw - pad, fy + 23, f"{streak}D STREAK", "g400", 10.5, "subtle", "end", tracking="0.04em")
     s.line(fx, fy + header_h, fx + fw, fy + header_h, stroke="border")
 
     cw = (fw - 2 * pad - 2 * gap) / 3
