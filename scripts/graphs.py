@@ -49,8 +49,8 @@ def ink_on(fill_hex):
 
 def count_text(count, maxw, size):
     txt = f"{count / 1000:.1f}k" if count >= 1000 else str(count)
-    while text_width(txt, "g500", size) > maxw and size > 7:
-        size -= 0.5
+    while text_width(txt, "g500", size) > maxw and size > 5.2:
+        size -= 0.4
     return txt, size
 
 
@@ -71,7 +71,7 @@ class Dim:
 
 
 DESKTOP_6M = Dim(880, 26, 31.4, 31.4, 27.6, 27.6, 2, 11, 20, rows=1, num=10.5)
-DESKTOP_YEAR = Dim(880, 26, 30.2, 30.2, 26.6, 26.6, 2, 11, 18, rows=2, num=9.5)
+DESKTOP_YEAR = Dim(880, 16, 15.75, 16.5, 13.7, 14.0, 2, 10.5, 18, rows=1, num=7.4)
 PHONE_6M = Dim(440, 18, 49, 39, 43, 33, 2, 11, 20, rows=1, num=12.5, side=True)
 PHONE_YEAR = Dim(440, 16, 28.0, 28.0, 24.8, 24.8, 2, 10.5, 18, rows=4, num=9)
 
@@ -151,7 +151,8 @@ def draw_grid(s, dim, x, y, inner_w, cells, start):
                     continue
                 cx = gx + (row if dim.side else (col - c0)) * dim.px
                 cy = gy + ((col - c0) if dim.side else row) * dim.py
-                txt, size = count_text(cnt, dim.cw - 3, dim.num)
+                margin = 1.5 if dim.cw < 18 else 3
+                txt, size = count_text(cnt, dim.cw - margin, dim.num)
                 fill = levels[level_of(cnt, top)]
                 ink = ink_on(fill)
                 s.text(
