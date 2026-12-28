@@ -44,6 +44,13 @@
   ],
   "featured": [
     {
+      "repo": "snn-post-stroke-plasticity",
+      "title": "SNN Post-Stroke Plasticity",
+      "period": "2026 – Present",
+      "summary": "LIF-STDP spiking neural network simulating post-stroke focal lesions, memory decay, and recall recovery.",
+      "url": "https://github.com/NureniJamiu/snn-post-stroke-plasticity"
+    },
+    {
       "repo": "root",
       "title": "Root",
       "period": "2026 – Present",
@@ -73,7 +80,6 @@
     }
   ],
   "more_projects": [
-    { "name": "SNN Post-Stroke Plasticity", "url": "https://github.com/NureniJamiu/snn-post-stroke-plasticity" },
     { "name": "AmaLearn", "url": "https://github.com/NureniJamiu/amatech-learning-hub" },
     { "name": "EkoPulse", "url": "https://github.com/NureniJamiu/ekopulse" },
     { "name": "Torollo", "url": "https://github.com/NureniJamiu/Torollo" }
