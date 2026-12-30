@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29",
+  "fetched": "2026-12-30",
   "sources": {
     "meta": {
       "followers": 19,
@@ -84,7 +84,7 @@
         "language": "Python",
         "name": "NureniJamiu",
         "stars": 0,
-        "updated_at": "2026-12-28",
+        "updated_at": "2026-12-29",
         "url": "https://github.com/NureniJamiu/NureniJamiu"
       },
       "RSA-Factoring-Challenge": {
@@ -3397,8 +3397,8 @@
       "2026-12-26": 4,
       "2026-12-27": 107,
       "2026-12-28": 93,
-      "2026-12-29": 6,
-      "2026-12-30": 0,
+      "2026-12-29": 15,
+      "2026-12-30": 8,
       "2026-12-31": 0
     }
   }
